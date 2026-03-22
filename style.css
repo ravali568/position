@@ -1,0 +1,111 @@
+.cont {
+    position: relative;
+}
+
+.head {
+    padding-left: 25px;
+    padding-top: 40px;
+}
+
+.h1 {
+    position: absolute;
+    top: 50%;
+    left: 45%;
+
+    color: whitesmoke;
+}
+
+.logo {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    margin-right: 10px;
+}
+
+.container {
+    width: 1250px;
+    height: 425px;
+    /* border: 2px solid peachpuff; */
+    padding: 20px;
+    position: relative;
+}
+
+.container-a {
+    width: 1270px;
+    /* height: 200px; */
+    /* border: 2px solid blue; */
+    /* padding: 10px; */
+    position: relative;
+}
+
+.container-1 {
+    display: inline-block;
+    width: 300px;
+    /* height: 180px; */
+    padding: 5px;
+}
+
+.container-2 {
+    display: inline-block;
+    width: 300px;
+    /* height: 180px; */
+    padding: 5px;
+}
+
+.container-3 {
+    display: inline-block;
+    width: 300px;
+    /* height: 180px; */
+    padding: 5px;
+}
+
+.container-4 {
+    display: inline-block;
+    width: 300px;
+    /* height: 180px; */
+    padding: 5px;
+}
+
+.container-b {
+    width: 1270px;
+    /* border: 2px solid blue; */
+    /* padding: 10px; */
+    height: 210px;
+}
+
+.container-5 {
+    width: 300px;
+    padding: 5px;
+    display: inline-block;
+}
+
+.container-6 {
+    display: inline-block;
+    width: 300px;
+    padding: 5px;
+}
+
+.container-7 {
+    display: inline-block;
+    width: 300px;
+    padding: 5px;
+}
+
+.container-8 {
+    display: inline-block;
+    width: 300px;
+    padding: 5px;
+}
+
+h3 {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 5px;
+    margin: 0px;
+}
+
+img {
+    width: 100%;
+}
